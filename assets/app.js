@@ -159,8 +159,8 @@ form.addEventListener('submit',function(ev){
   err.hidden=true;
   var rows=[['Veče',label(e)],['Sto',chosen.name],['Broj gostiju',String(guests)],['Ime',name],['Telefon',phone]];
   document.getElementById('confirmList').innerHTML=rows.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+r[1].replace(/</g,'&lt;')+'</dd>';}).join('');
-  var text='Zdravo, želim da rezervišem sto u Porta Clubu.\nVeče: '+label(e)+'\nSto: '+chosen.name+'\nBroj gostiju: '+guests+'\nIme: '+name+'\nTelefon: '+phone;
-  document.getElementById('waLink').href='https://wa.me/381693750889?text='+encodeURIComponent(text);
+  var text='Zdravo, želim da rezervišem sto u Klubu Rubin.\nVeče: '+label(e)+'\nSto: '+chosen.name+'\nBroj gostiju: '+guests+'\nIme: '+name+'\nTelefon: '+phone;
+  document.getElementById('waLink').href='https://wa.me/381600000000?text='+encodeURIComponent(text);
   confirm.hidden=false;
   confirm.scrollIntoView({behavior:'smooth',block:'nearest'});
 });
